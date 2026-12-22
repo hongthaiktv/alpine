@@ -1,0 +1,211 @@
+password_pbkdf2: crypto gcry_sha512 normal pbkdf2
+exfat: fshelp
+xzio: crypto
+bufio:
+xnu_uuid: gcry_md5
+mul_test: functional_test
+cpio_be: archelp
+offsetio:
+gettext:
+memdisk:
+keystatus: extcmd
+macho:
+crc64: crypto
+shift_test: functional_test
+mdraid09: diskfilter
+hfs: fshelp
+loadenv: disk extcmd
+lsacpi: acpi extcmd
+scsi:
+hfsplus: fshelp
+part_sunpc:
+xfs: fshelp
+sleep: normal extcmd
+part_dfly:
+minix2_be:
+setjmp:
+lsefi:
+mdraid1x: diskfilter
+linux: boot fdt
+progress: normal
+part_bsd: part_msdos
+ldm: diskfilter part_gpt part_msdos
+iso9660: fshelp
+terminfo: extcmd
+gcry_serpent: crypto
+ctz_test: functional_test
+font: bufio video
+true:
+odc: archelp
+jfs:
+gcry_seed: crypto
+crypto:
+ufs1_be:
+div_test: functional_test div
+reiserfs: fshelp
+chain: net efinet boot
+minix3_be:
+zfs: gzio
+search_fs_uuid:
+luks: crypto cryptodisk pbkdf2
+functional_test: video video_fb btrfs extcmd
+cryptodisk: crypto procfs extcmd
+jpeg: bufio bitmap
+gcry_sha512: crypto
+gcry_sha256: crypto
+gcry_des: crypto
+ntfs: fshelp
+gfxterm: font video
+gcry_cast5: crypto
+dm_nv: diskfilter
+gcry_rmd160: crypto
+part_acorn:
+serial: terminfo extcmd
+time:
+nilfs2: fshelp
+bswap_test: functional_test
+verify: crypto gcry_sha1 mpi extcmd
+gcry_rsa: verify mpi
+gcry_crc: crypto
+gfxmenu: font gfxterm video_colors video normal trig bitmap bitmap_scale
+video_colors:
+password: crypto normal
+read:
+msdospart: disk parttool
+geli: crypto cryptodisk gcry_sha512 gcry_sha256 pbkdf2
+ntfscomp: ntfs
+minicmd:
+video:
+gfxterm_menu: font functional_test normal video_fb procfs
+gcry_sha1: crypto
+gcry_rfc2268: crypto
+gcry_dsa: verify mpi
+minix2:
+mdraid09_be: diskfilter
+ls: normal extcmd
+net: bufio datetime priority_queue boot
+gcry_rijndael: crypto
+part_dvh:
+minix3:
+halt:
+efinet: net
+videoinfo: video
+datehook: datetime normal
+mmap:
+lzopio: crypto
+file: offsetio macho elf extcmd
+probe: extcmd
+datetime:
+archelp:
+part_sun:
+gptsync: disk
+test:
+normal: bufio gettext crypto boot extcmd terminal
+kernel:
+part_plan:
+loopback: extcmd
+disk:
+videotest_checksum: font functional_test video_fb
+tftp: net priority_queue
+mpi: crypto
+video_fb:
+hexdump: extcmd
+tga: bufio bitmap
+newc: archelp
+cat: extcmd
+gcry_tiger: crypto
+cpio: archelp
+afs: fshelp
+search_fs_file:
+gcry_whirlpool: crypto
+ufs1:
+priority_queue:
+acpi: mmap extcmd
+ufs2:
+udf: fshelp
+testload:
+squash4: xzio lzopio gzio fshelp
+raid5rec: diskfilter
+diskfilter:
+btrfs: lzopio gzio
+png: bufio bitmap
+help: normal extcmd
+cbfs: archelp
+affs: fshelp
+procfs: archelp
+part_gpt:
+tar: archelp
+part_amiga:
+bfs: fshelp
+signature_test: functional_test procfs
+cmdline_cat_test: font functional_test normal video_fb procfs
+tr: extcmd
+sleep_test: functional_test datetime
+search: search_fs_uuid search_fs_file search_label extcmd
+memrw: extcmd
+gfxterm_background: gfxterm video_colors video bitmap extcmd bitmap_scale
+efi_gop: video video_fb
+reboot:
+boot:
+hashsum: crypto normal extcmd
+configfile: normal
+gcry_arcfour: crypto
+part_apple:
+lvm: diskfilter
+lsefimmap:
+ext2: fshelp
+efifwsetup: reboot
+raid6rec: diskfilter
+cmp_test: functional_test
+xen_boot: linux boot fdt
+parttool: normal
+macbless: disk
+gcry_idea: crypto
+sfs: fshelp
+fat: fshelp
+zfscrypt: crypto zfs gcry_sha1 gcry_rijndael extcmd pbkdf2
+search_label:
+gzio:
+gcry_md4: crypto
+zfsinfo: zfs
+gcry_md5: crypto
+gcry_camellia: crypto
+videotest: font gfxmenu video
+trig:
+part_msdos:
+fshelp:
+romfs: fshelp
+pbkdf2_test: functional_test gcry_sha1 pbkdf2
+elf:
+bitmap:
+adler32: crypto
+syslinuxcfg: normal extcmd
+fdt:
+http: net
+f2fs: fshelp
+gcry_blowfish: crypto
+extcmd:
+setjmp_test: setjmp functional_test
+lssal:
+cmp:
+regexp: normal extcmd
+bitmap_scale: bitmap
+lsmmap: mmap
+lsefisystab:
+exfctest: functional_test
+pbkdf2: crypto
+xnu_uuid_test: functional_test
+test_blockarg: normal extcmd
+hfspluscomp: hfsplus gzio
+eval: normal
+date: datetime normal
+terminal:
+div:
+minix_be:
+gcry_twofish: crypto
+testspeed: normal extcmd
+hello: extcmd
+echo: extcmd
+blocklist:
+minix:
+all_video: efi_gop
