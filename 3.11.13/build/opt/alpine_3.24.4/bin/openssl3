@@ -1,0 +1,2 @@
+#!/bin/sh
+exec /opt/alpine_3.24.4/lib/ld-musl-aarch64.so.1 --library-path /opt/alpine_3.24.4/lib/ /opt/alpine_3.24.4/bin/openssl "$@"

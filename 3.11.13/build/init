@@ -317,7 +317,7 @@ prepare_zfs_root() {
 
 # Spread out busybox symlinks and make them available without full path
 /bin/busybox --install -s
-export PATH=/bin:/sbin:/usr/bin:/usr/sbin:/usr/local/bin:/usr/local/sbin
+export PATH=/bin:/sbin:/usr/bin:/usr/sbin:/usr/local/bin:/usr/local/sbin:/opt/alpine_3.24.4/bin
 
 # Make sure /dev/null is a device node. If /dev/null does not exist yet, the command
 # mounting the devtmpfs will create it implicitly as an file with the "2>" redirection.
